@@ -1,8 +1,13 @@
 {% extends "base.html" %}
+{% load static %}
+
 {% block content %}
 <h1>Welcome to my Favorite Things!</h1>
 
 <h2>My Favorite Foods</h2>
+
+<img src="{% static 'images/burger.jpeg' %}" alt="A juicy burger">
+
 <ul>
   <li>Pizza</li>
   <li>Burgers</li>
