@@ -5,8 +5,9 @@
 <h2>My Favorite Movies</h2>
 
 <ul>
-  <li>Doom</li>
-  <li>Transformers</li>
+  {% for movie in movies %}
+  <li>{{ movie }}</li>
+  {% endfor %}
 </ul>
 
 <a href="{% url 'pages:home' %}">Back to home</a>

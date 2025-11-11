@@ -7,4 +7,6 @@ def home(request):
 
 
 def movies(request):
-    return render(request, "pages/movies.html")
+    movies = ["Doom", "Transformers", "Star Wars"]
+    context = {"movies": movies}
+    return render(request, "pages/movies.html", context)
